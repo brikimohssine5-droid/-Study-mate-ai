@@ -51,10 +51,10 @@ final class KeyboardViewController: UIInputViewController {
         controls.spacing = 5
         controls.distribution = .fillEqually
         controls.addArrangedSubview(makeKey("١٢٣", color: .darkGray) { })
-        controls.addArrangedSubview(makeKey("،", color: .darkGray) { self.insertText("،") })
-        controls.addArrangedSubview(makeKey("مسافة", color: .darkGray) { self.insertText(" ") })
-        controls.addArrangedSubview(makeKey(".", color: .darkGray) { self.insertText(".") })
-        controls.addArrangedSubview(makeKey("↵", color: .systemBlue) { self.insertText("\n") })
+        controls.addArrangedSubview(makeKey("،", color: .darkGray) { self.textDocumentProxy.insertText("،") })
+        controls.addArrangedSubview(makeKey("مسافة", color: .darkGray) { self.textDocumentProxy.insertText(" ") })
+        controls.addArrangedSubview(makeKey(".", color: .darkGray) { self.textDocumentProxy.insertText(".") })
+        controls.addArrangedSubview(makeKey("↵", color: .systemBlue) { self.textDocumentProxy.insertText("\n") })
         root.addArrangedSubview(controls)
     }
 
@@ -63,7 +63,7 @@ final class KeyboardViewController: UIInputViewController {
         row.axis = .horizontal
         row.spacing = 4
         row.distribution = .fillEqually
-        titles.forEach { title in row.addArrangedSubview(makeKey(title, color: .secondarySystemBackground, font: font) { self.insertText(title) }) }
+        titles.forEach { title in row.addArrangedSubview(makeKey(title, color: .secondarySystemBackground, font: font) { self.textDocumentProxy.insertText(title) }) }
         root.addArrangedSubview(row)
     }
 

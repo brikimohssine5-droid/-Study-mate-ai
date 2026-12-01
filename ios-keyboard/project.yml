@@ -30,8 +30,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.brikimohssine5.ArabicKeyboard.Keyboard
         INFOPLIST_KEY_CFBundleDisplayName: Arabic Keyboard
-        INFOPLIST_KEY_NSExtension_NSExtensionPointIdentifier: com.apple.keyboard-service
-        INFOPLIST_KEY_NSExtension_NSExtensionPrincipalClass: "$(PRODUCT_MODULE_NAME).KeyboardViewController"
-        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: KeyboardExtension/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
         APPLICATION_EXTENSION_API_ONLY: YES
         TARGETED_DEVICE_FAMILY: "1,2"

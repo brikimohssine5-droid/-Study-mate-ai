@@ -1,0 +1,35 @@
+name: ArabicIOSKeyboard
+options:
+  bundleIdPrefix: com.brikimohssine5
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  ArabicKeyboardApp:
+    type: application
+    platform: iOS
+    sources:
+      - path: App
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.brikimohssine5.ArabicKeyboard
+        INFOPLIST_KEY_CFBundleDisplayName: Arabic Keyboard
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        GENERATE_INFOPLIST_FILE: YES
+        TARGETED_DEVICE_FAMILY: "1,2"
+    dependencies:
+      - target: ArabicKeyboardExtension
+        embed: true
+  ArabicKeyboardExtension:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: KeyboardExtension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.brikimohssine5.ArabicKeyboard.Keyboard
+        INFOPLIST_KEY_CFBundleDisplayName: Arabic Keyboard
+        INFOPLIST_KEY_NSExtension_NSExtensionPointIdentifier: com.apple.keyboard-service
+        INFOPLIST_KEY_NSExtension_NSExtensionPrincipalClass: "$(PRODUCT_MODULE_NAME).KeyboardViewController"
+        GENERATE_INFOPLIST_FILE: YES
+        APPLICATION_EXTENSION_API_ONLY: YES
+        TARGETED_DEVICE_FAMILY: "1,2"

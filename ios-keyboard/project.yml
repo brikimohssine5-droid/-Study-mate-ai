@@ -13,6 +13,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.brikimohssine5.ArabicKeyboard
         INFOPLIST_KEY_CFBundleDisplayName: Arabic Keyboard
+        INFOPLIST_KEY_CFBundleIconName: AppIcon
         INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         GENERATE_INFOPLIST_FILE: YES

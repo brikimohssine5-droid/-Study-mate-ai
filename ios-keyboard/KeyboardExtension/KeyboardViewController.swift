@@ -25,7 +25,8 @@ final class KeyboardViewController: UIInputViewController {
             root.leadingAnchor.constraint(equalTo: view.leadingAnchor, constant: 4),
             root.trailingAnchor.constraint(equalTo: view.trailingAnchor, constant: -4),
             root.topAnchor.constraint(equalTo: view.topAnchor, constant: 8),
-            root.bottomAnchor.constraint(equalTo: view.bottomAnchor, constant: -8)
+            root.bottomAnchor.constraint(equalTo: view.bottomAnchor, constant: -8),
+            view.heightAnchor.constraint(equalToConstant: 320)
         ])
         rebuild()
     }
